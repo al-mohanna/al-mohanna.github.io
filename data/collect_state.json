@@ -13,7 +13,14 @@
 "خالد المهنا ليلة 26 رمضان 1436|",
 "خالد المهنا ليلة 28 رمضان 1436|",
 "خالد المهنا ليلة 12 رمضان 1441|",
-"خالد المهنا ليلة 15 رمضان 1441|"
+"خالد المهنا ليلة 15 رمضان 1441|",
+"خالد المهنا ليلة 27 رمضان 1441|",
+"خالد المهنا ليلة 8 رمضان 1437|",
+"خالد المهنا صلاة العشاء 5 شعبان 1441|",
+"خالد المهنا تراويح 1441 كاملة|",
+"خالد المهنا تهجد 1436 كاملة|",
+"صلاة الفجر خالد المهنا صفر 1441|",
+"خالد المهنا المغرب العشاء صفر 1441|"
 ],
 "chan_done": [
 "UC_wCCx6Ax_392qFT1IeXAYA",
@@ -43,17 +50,25 @@
 "UCIfXymcmOpf3oslAZQVb1ZA",
 "UCRNB6vJUvNnBAgczXJ3dURA",
 "UCo_DYQiPdm6QIbzEJpOTI9Q",
-"UCCxs32oGDZK6qijKknv-Jwg"
+"UCCxs32oGDZK6qijKknv-Jwg",
+"UC1famrM8tUvmL47TfajpfAA",
+"UCW4iTf-DUAK5cKmBmLRky0g",
+"UCwXoLtFWcJalnapeXfhg7tg",
+"UCV_goLnL_yBLx7xIjtWG7bg",
+"UC6qm4sHTyC7Cr9CS0Pym7PQ",
+"UC-_6oDnllDuNN0PXwxIkk4g"
 ],
 "own": "UCvM1oTot_wCmj7VXUH7ZOsA",
 "complete": false,
 "mushaf_ch": [
 "UC-A7qG_CfqUiipS87ie5dew",
 "UC49mT_ZxX4voy5l772HRtUA",
+"UC4Vx432wVz23XWO8kkG-ebA",
 "UCB1dw8qjx1-MLC2TQGhRo0A",
 "UCMjDcmrWMTMIGav5qIdDxcQ",
 "UCV43qEb3ljGKQgajTU0k6hA",
 "UCd321Kctv53F5c9lpxgOywg",
+"UCjzebqb5g-OvLIZiK9zs1og",
 "UCvH5g81orHLTEnqFOJsFGHg"
 ],
 "runs": [
@@ -76,9 +91,14 @@
 "at": "2026-11-17T09:37:18Z",
 "added": 713,
 "total": 12667
+},
+{
+"at": "2026-12-01T11:04:52Z",
+"added": 0,
+"total": 6330
 }
 ],
-"last_total": 12667,
+"last_total": 6330,
 "chan_tok": {
 "UCMZ4Gw9vw9Qp9eK0gUyBNhQ": null,
 "UCBc5f-MDWCEzjYD_w4F9CVw": null,
@@ -99,6 +119,12 @@
 "UCRNB6vJUvNnBAgczXJ3dURA": null,
 "UCo_DYQiPdm6QIbzEJpOTI9Q": null,
 "UCCxs32oGDZK6qijKknv-Jwg": null,
-"UC1famrM8tUvmL47TfajpfAA": "EAAaH1BUOkNLWUVJaEEyUVRRd1JFWkRNVEJDTURrNU1UUTQ"
+"UC1famrM8tUvmL47TfajpfAA": null,
+"UCW4iTf-DUAK5cKmBmLRky0g": null,
+"UCwXoLtFWcJalnapeXfhg7tg": null,
+"UCV_goLnL_yBLx7xIjtWG7bg": null,
+"UC6qm4sHTyC7Cr9CS0Pym7PQ": null,
+"UC-_6oDnllDuNN0PXwxIkk4g": null,
+"UCu0SHssa0vrV6VhlkQVkQDg": "EAAaIVBUOkNLcUlBU0lRTlRKR05qRkNNa1V6TURWQk5UVXpSZw"
 }
 }

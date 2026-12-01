@@ -1,9 +1,9 @@
 {
  "complete": false,
- "total": 4955,
- "tasks_done": 14,
+ "total": 6330,
+ "tasks_done": 21,
  "tasks_all": 178,
- "channels_done": 28,
+ "channels_done": 34,
  "runs": [
   {
    "at": "2026-11-16T20:30:12Z",
@@ -24,7 +24,12 @@
    "at": "2026-11-17T09:37:18Z",
    "added": 713,
    "total": 12667
+  },
+  {
+   "at": "2026-12-01T11:04:52Z",
+   "added": 0,
+   "total": 6330
   }
  ],
- "updated_utc": "2026-11-17T09:38:08Z"
+ "updated_utc": "2026-12-01T11:04:52Z"
 }
